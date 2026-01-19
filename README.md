@@ -1,5 +1,5 @@
 
-#  Flutter Firebase Authentication App
+#  Flutter Travel App Assignment
 
 A Flutter mobile application implementing **Firebase Email & Password Authentication** using **Provider** for state management.
 The app supports user signup, login, logout, and persistent authentication sessions.
