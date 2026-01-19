@@ -1,12 +1,12 @@
 
-# 🔐 Flutter Firebase Authentication App
+#  Flutter Firebase Authentication App
 
 A Flutter mobile application implementing **Firebase Email & Password Authentication** using **Provider** for state management.
 The app supports user signup, login, logout, and persistent authentication sessions.
 
 ---
 
-## ✨ Features
+##  Features
 
 * Firebase Email & Password Authentication
 * User Signup and Login
@@ -17,7 +17,7 @@ The app supports user signup, login, logout, and persistent authentication sessi
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 * Flutter
 * Dart
@@ -26,7 +26,7 @@ The app supports user signup, login, logout, and persistent authentication sessi
 
 ---
 
-## 🔑 Authentication Flow
+##  Authentication Flow
 
 * New users create an account using email and password
 * Existing users log in with the same credentials
@@ -35,7 +35,7 @@ The app supports user signup, login, logout, and persistent authentication sessi
 
 ---
 
-## ⚙️ Firebase Setup (Required)
+##  Firebase Setup (Required)
 
 1. Create a Firebase project
 2. Register the Android app with the correct package name
@@ -50,7 +50,7 @@ The app supports user signup, login, logout, and persistent authentication sessi
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 ```bash
 flutter clean
@@ -60,7 +60,7 @@ flutter run
 
 ---
 
-## 📦 Dependencies
+##  Dependencies
 
 ```yaml
 firebase_core
@@ -70,7 +70,7 @@ provider
 
 ---
 
-## 🧪 Usage
+##  Usage
 
 * Sign up with any valid email and a password (minimum 6 characters)
 * Log in using the same credentials
@@ -78,14 +78,6 @@ provider
 
 ---
 
-## 🚀 Future Enhancements
-
-* Auto-login using Splash Screen
-* Firestore user profile storage
-* Google Sign-In
-* Form validation and improved UI
-
----
 
 
 
